@@ -1,5 +1,7 @@
 # ffs
 
+![A marble bust hides its face in its hand, the letters ffs cut into the plinth](https://raw.githubusercontent.com/trieloff/ffs/main/docs/hero.webp)
+
 **Friendly Following Sudo** (or, let's be honest, the more colorful interpretation)
 
 `ffs` is a shell function that reruns the previous command with sudo privileges. Because we've all been there: you run a command, it fails with a permission error, and you just want to say... well, you know.
